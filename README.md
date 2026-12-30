@@ -44,6 +44,11 @@ IT7207-Machine-Failure-Prediction/
 ├── requirements.txt
 ├── data_dictionary.md
 ├── .gitignore
+├── ai4i2020.csv
+├── machine_train.csv
+├── machine_validation.csv
+├── machine_validation_input.csv
+├── val_predictions.csv.out
 ├── IT7207_Machine_Failure_Prediction.ipynb
 ├── inference_client.py
 ├── test_client.py
