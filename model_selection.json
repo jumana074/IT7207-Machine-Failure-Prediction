@@ -1,0 +1,7 @@
+{
+  "training_job_name": "sagemaker-xgboost-2026-12-30-08-35-57-070",
+  "model_version": "xgboost-1.0-1-v1",
+  "selected_threshold": 0.35,
+  "validation_batch_duration_sec": 262.19,
+  "notes": "Selected on validation set only; test set untouched."
+}
