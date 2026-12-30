@@ -1,0 +1,64 @@
+{
+  "model_version": "xgboost-1.0-1-v1",
+  "training_job_name": "sagemaker-xgboost-2026-12-30-08-35-57-070",
+  "model_s3_uri": "s3://c231105a5813505l16870398t1w724867476-sandboxbucket-j52uvfi0sxrq/IT7207-capstone/output/sagemaker-xgboost-2026-12-30-08-35-57-070/output/model.tar.gz",
+  "model_archive_local": "model/model.tar.gz",
+  "model_size_bytes": 34095,
+  "selected_threshold": 0.35,
+  "score_meaning": "Raw XGBoost binary:logistic output score (not independently calibrated probability).",
+  "raw_feature_order": [
+    {
+      "name": "Type",
+      "unit": "category (L, M, H)"
+    },
+    {
+      "name": "Air temperature [K]",
+      "unit": "Kelvin"
+    },
+    {
+      "name": "Process temperature [K]",
+      "unit": "Kelvin"
+    },
+    {
+      "name": "Rotational speed [rpm]",
+      "unit": "rpm"
+    },
+    {
+      "name": "Torque [Nm]",
+      "unit": "Nm"
+    },
+    {
+      "name": "Tool wear [min]",
+      "unit": "minutes"
+    }
+  ],
+  "processed_feature_order": [
+    "Type_L",
+    "Type_M",
+    "Type_H",
+    "Air_temperature",
+    "Process_temperature",
+    "Rotational_speed",
+    "Torque",
+    "Tool_wear"
+  ],
+  "target_column": "Machine failure",
+  "excluded_columns": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "runtime_versions": {
+    "python": "3.10.20",
+    "kernel": "conda_python3",
+    "aws_region": "us-east-1",
+    "sagemaker_sdk": "2.189.0",
+    "boto3": "1.45.5",
+    "scikit_learn": "1.7.2",
+    "sagemaker_xgboost_container": "1.0-1"
+  }
+}
