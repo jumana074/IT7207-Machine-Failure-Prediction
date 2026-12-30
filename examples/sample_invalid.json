@@ -1,0 +1,9 @@
+[
+  {
+    "Type": "X",
+    "Air temperature [K]": 298.1,
+    "Process temperature [K]": 308.6,
+    "Rotational speed [rpm]": "high",
+    "Torque [Nm]": 42.8
+  }
+]
